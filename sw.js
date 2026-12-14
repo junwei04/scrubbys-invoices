@@ -1,4 +1,4 @@
-const CACHE_NAME = 'scrubbys-invoice-v24';
+const CACHE_NAME = 'scrubbys-invoice-v25';
 const ASSETS = [
   './',
   './index.html',
